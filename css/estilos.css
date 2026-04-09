@@ -1,0 +1,394 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'open sans';
+}
+
+.contenedor{
+    padding: 60px 0;
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    overflow: hidden;
+}
+
+.titulo{
+    color: #2a3773;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+/* Header */
+
+header{
+    width: 100%;
+    height: 600px;
+    background: #cff4c4; 
+    /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, hsla(301, 96%, 70%, 0.74), #f4c4f3); 
+     /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, hwb(101 41% 1% / 0.486), hwb(239 76% 4% / 0.678)), url(../img/portada.jpg);
+     /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */ ;
+     background-size: cover;
+     background-attachment: fixed;
+     position: absolute;
+     
+     * {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+}
+
+/* Scroll suave al hacer clic en el menú */
+html {
+    scroll-behavior: smooth;
+}
+
+.contenedor {
+    padding: 60px 0;
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    overflow: hidden;
+}
+
+.titulo {
+    color: #2a3773;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+/* --- HEADER Y LA CURVA --- */
+header {
+    width: 100%;
+    height: 600px;
+    /* Degradado de colores */
+    background: linear-gradient(to right, rgba(162, 70, 160, 0.486), rgba(10, 10, 178, 0.678)), url('img/portada.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    position: absolute; /* Muy importante para que la curva se posicione bien */
+}
+
+nav {
+    text-align: right;
+    padding: 30px 50px 0 0;
+}
+
+nav > a {
+    color: #fff;
+    font-weight: 300;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 18px;
+}
+
+nav > a:hover {
+    text-decoration: underline;
+}
+
+header .textos-header {
+    display: flex;
+    height: 430px;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.textos-header h1 {
+    font-size: 50px;
+    color: #fff;
+}
+
+.textos-header h2 {
+    font-size: 30px;
+    font-weight: 300;
+    color: #fff;
+}
+
+/* Así funciona el corte curvo */
+.wave {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+/* --- SECCIONES --- */
+.sobre-nosotros p {
+    font-weight: 300;
+    text-align: justify;
+    line-height: 1.6;
+}
+
+.abut-services {
+    background: #f2f2f2;
+    padding-bottom: 30px;
+}
+
+.servicio-cont {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.servicio-ind {
+    width: 28%;
+    text-align: center;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.servicio-ind h3 {
+    margin: 10px 0;
+    color: #4d0686;
+}
+
+.servicio-ind p {
+    font-weight: 300;
+    text-align: justify;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+}
+
+.cards .card {
+    background: #4d0686;
+    padding: 30px;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.cards .card > .contenido-textos-card {
+    color: #fff;
+    text-align: center;
+}
+
+/* --- RESPONSIVE DESIGN (Para celulares) --- */
+@media screen and (max-width: 900px) {
+    .servicio-cont {
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .servicio-ind {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}
+}
+
+nav{
+    text-align: right;
+    padding: 30px 50px 0 0;
+}
+
+nav > a{
+    color: #fff;
+    font-weight: 300;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+nav > a:hover{
+    text-decoration: underline;
+}
+
+header .textos-header{
+    display: flex;
+    height: 430px;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.textos-header h1{
+    font-size: 50px;
+    color: lch(100% 0.01 296.81 / 0);
+}
+
+.textos-header h2{
+    font-size: 30px;
+    font-weight: 300;
+    color: #fff;
+}
+.wave{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Contenedor principal de las tarjetas */
+.contenedor-etapas {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap; /* Para que en el celular se pongan una debajo de otra */
+    gap: 20px;
+}
+
+/* Estilo de cada tarjeta */
+.etapa-card {
+    width: 31%;
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden; /* Corta la imagen para que encaje en las esquinas redondeadas */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease; /* Animación suave */
+    border-bottom: 5px solid hsl(133, 91%, 27%); /* Un detalle de color abajo */
+}
+
+/* Efecto al pasar el mouse */
+.etapa-card:hover {
+    transform: translateY(-10px); /* La tarjeta sube un poquito */
+}
+
+/* Ajuste de las imágenes */
+.etapa-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Evita que la imagen se estire feo */
+}
+
+/* Texto dentro de las tarjetas */
+.etapa-info {
+    padding: 20px;
+    text-align: center;
+}
+
+.etapa-info h3 {
+    color: #2a3773;
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.etapa-info p {
+    font-size: 15px;
+    font-weight: 300;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Responsivo para celulares */
+@media screen and (max-width: 800px) {
+    .etapa-card {
+        width: 100%; /* Una sola tarjeta por fila en móviles */
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: lch(97.63% 1.03 290.33 / 0); /* Un fondo gris muy claro para que resalten las tarjetas */
+}
+
+/* Header Recto sin curva */
+header {
+    width: 100%;
+    height: 400px;
+    background: linear-gradient(to right, hsla(118, 96%, 70%, 0.8), #cef4c4), url('../img/portada.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    position: relative;
+    color: #fff;
+}
+
+nav {
+    text-align: right;
+    padding: 30px 50px 0 0;
+}
+
+nav > a {
+    color: #fff;
+    font-weight: 300;
+    text-decoration: none;
+    margin-right: 20px;
+    transition: color 0.3s;
+}
+
+nav > a:hover {
+    color: hsl(133, 91%, 27%);
+    text-decoration: underline;
+}
+
+header .textos-header {
+    display: flex;
+    height: 300px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.textos-header h1 {
+    font-size: 50px;
+}
+
+.textos-header h2 {
+    font-size: 25px;
+    font-weight: 300;
+}
+
+/* Estilo de las Tarjetas (Etapas) */
+.tarjeta-etapa {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta-etapa:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.titulo {
+    color: hsl(133, 91%, 27%);
+    font-weight: 700;
+}
+
+/* Color personalizado para el acordeón de Bootstrap */
+.accordion-button:not(.collapsed) {
+    background-color: hsl(133, 91%, 27%);
+    color: bisque;
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 0 0.25rem rgba(77, 6, 134, 0.25);
+    border-color: hsl(133, 91%, 27%);
+}
+
+.accordion-item {
+    border-radius: 10px !important;
+    overflow: hidden;
+    margin-bottom: 10px;
+    border: none;
+}
+
+
